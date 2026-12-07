@@ -1,0 +1,7 @@
+**/Builds/
+**/JuceLibraryCode/
+**/.vs/
+
+"Ableton Utility.jucer"
+
+!"/Builds/VisualStudio2022/x64/Release/VST3/Ableton Utility.vst3"
